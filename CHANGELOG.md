@@ -1,3 +1,10 @@
+## [3.3.1](https://github.com/aashari/mcp-server-atlassian-confluence/compare/v3.3.0...v3.3.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* HTTP mode serves this machine only unless MCP_HTTP_HOST and MCP_HTTP_TOKEN are set ([29cc54a](https://github.com/aashari/mcp-server-atlassian-confluence/commit/29cc54ae21e6d52ce48204d3e308c0501e3f729e))
+
 # [3.3.0](https://github.com/aashari/mcp-server-atlassian-confluence/compare/v3.2.1...v3.3.0) (2025-12-03)
 
 
